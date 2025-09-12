@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+
+    <p id="lamp"></p>
+
+    <center>
+        <h2>Signup</h2>
+        <input type="email" id="mail" placeholder="Email"><br><br>
+        <input type="Password" id="pass" placeholder="*****"><br><br>
+        <button onclick="signupFunction()">Signup</button>
+
+        <br> <br> <br> <br> <br> <br> <br> <br>
+
+        <h2>Login</h2>
+
+        <p id="mssg"></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </center>
+        <script>
+    var passwords = []
+    var emails = []
+    
+    // login function start
+
+    function signupFunction(){
+
+        // get user inputs
+        var email = document.getElementById('mail-').value
+        var pass = document.getElementById('pass-').value
+
+
+        var mmsg = ""
+
+        for (var i =0; i < email.length; i++){
+
+            if (emails [i] == email && passwords[i] == pass){
+                mssg
+            }
+        }
+
+        // add to arrays
+        passwords.push(pass)
+        emails.push(email)
+
+        console.log(passwords, emails)
+    }
+</script>
+    
+
+    
+</body>
+</html>

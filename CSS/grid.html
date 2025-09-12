@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Grid in CSS</title>
+
+        <style>
+
+            *{
+                margin: 0%;
+                padding: 0%;
+
+                font-size: 20px;
+                text-align: center;
+                font-family: verdana;
+                color: white;
+            }
+
+            .child{
+                background: teal;
+                padding: 30px;
+                border: 2px solid black;
+
+            }
+
+            .child:nth-child(even){
+                background-color: grey;
+                padding: 30px;
+            }
+
+            .parent-container{
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                column-gap: 5px;
+                /* grid-auto-rows: minmax(idopx, ); */
+                grid-template-rows: repeat(3, minmax(200px, auto));
+            }
+
+            
+        </style>
+    </head>
+    
+    <body>
+        
+        <section class="parent-container">
+            <section class="child">1</section>
+            <section class="child"></section>
+            <section class="child">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero atque repellat ducimus aliquam dicta delectus eveniet eaque tenetur doloremque fuga hic tempore sit doloribus rem repudiandae nostrum expedita, ipsam rerum accusantium aperiam eius eum iure eligendi quaerat? Corporis, aut quam!
+            </section>
+            <section class="child">4</section>
+            <section class="child">5</section>
+            <section class="child">6</section>
+        </section>
+    </body>
+</html>

@@ -1,0 +1,37 @@
+<script>
+
+    const person = {
+        firstName: 'Progress',
+        lastName: 'Lenebari',
+        age: 16,
+        isNigerian: 'true',
+        IsBroke: 'false',
+        gender: 'Female'
+    };
+
+    // dot annotation
+    console.log(person.age);
+
+    // bracket annotiation
+    console.log(person['isNigerian']);
+
+    console.log(typeof person);
+
+    const phone = {
+        brand: 'Apple',
+        model: 'Iphone Xr',
+        price: 220000,
+        date: '2018',
+        storage: '128gb',
+        pictureQuality: function(){
+            console.log('Best picture quality at that time');
+        },
+
+        getHot: function(){
+            console.log('It can boil water');
+        },
+
+    }
+    phone.pictureQuality();
+    
+</script>

@@ -1,0 +1,16 @@
+:root{
+    --font-color: red;
+    --bgColor: blue
+    ;
+    --borderLine: 3px solid purple;
+    --borderRadius: 3px;
+    --myPadding: 20px;
+    --myMargin: 20px;
+    --fontSize: 32px;
+    --centralizedText: center;
+}
+p{
+    color: var(--bgColor);
+    font-size: var(--myPadding);
+    border: var(--borderLine);
+}

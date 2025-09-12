@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title></title>
+	</head>
+	<body>
+		<!-- 
+		<p class="name">Palmer</p>
+		<p class="name">Enzo</p>
+		<p class="name">Pedro</p>
+		<p class="name">James</p>
+		<p class="name">Caicedo</p>
+		<p class="name">Tosin</p>
+ -->
+		<button id="btn">Get Input</button>
+
+
+	<center>
+		<h1 id="countDown" style="margin:auto; border:2px solid green; width: 100px; text-align: center;">10</h1>
+
+		<button onclick="restart()">RESTART</button>
+		
+	</center>
+
+
+
+	</body>
+
+	<script type="text/javascript">
+
+
+		let text = Number(document.querySelector('#countDown').innerHTML)
+
+		testTime = () =>{
+
+
+			text -= 1
+			document.querySelector('#countDown').innerHTML = text
+
+			if (text !== 0) {
+
+				if( text <= 3){
+					document.querySelector('#countDown').style.border = "2px solid red"
+				
+				}else if (text <= 5) {
+					document.querySelector('#countDown').style.border = "2px solid orange"
+				
+				}  
+
+				setTimeout(testTime, 2000)
+			}
+
+
+		}
+		setTimeout(testTime, 2000)
+
+
+		// restart = () =>{
+
+		// 	document.querySelector('#countDown').innerHTML = 10
+		// 	setTimeout(testTime, 2000)
+
+
+		// }
+
+
+		var num = 10
+		function demo2(){
+			console.log(num)
+
+			num = num -1
+			 if(num !== 0){
+				setTimeout(demo2, 1000) 
+			 }
+		}
+
+		setTimeout(demo2, 1000)
+
+
+
+
+
+		demo = () =>{
+			let input = document.querySelectorAll('.name')
+			for(var i = 0; i < input.length; i++){
+				console.log(input[i].innerHTML)
+			}
+		}
+		var btn = document.querySelector('#btn');
+		btn.addEventListener('click', demo)
+
+
+
+		// let name = 'jon sam'
+
+		// name = ''
+
+
+		// const time = '1pm'
+
+		// time = '13pm'
+
+		// ES5+ functions
+		// demo =()=> "new day, new money"
+		// console.log(demo())
+
+
+		// ES6+ ternary operators
+		// if (name !== "") {
+		// 	console.log('correct')
+		// }else{
+		// 	console.log("give me your name")
+		// }
+
+
+		// name !== "" ? console.log("correct") : console.log("give me your name")
+
+	</script>
+</html>
+
+<!-- EventListener -->
+<!-- timer -->
+<!--  -->

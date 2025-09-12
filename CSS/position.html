@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Position in CSS</title>
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+        body{
+            height: 200vh;
+        }
+            .parent{
+                border: 3px solid black;
+                /* position: relative; */
+            }
+            .child{
+                width: 200px;
+                height: 100px;
+            }
+
+            .box1{
+                background: red;
+                color: white;
+                position: absolute;
+                bottom: 50px;
+                /* top: 50px; */
+                /* bottom: -100px; */
+            }
+            
+            .box2{
+                background: blue;
+                color: white;
+                position: fixed;
+            }
+
+            .box3{
+                background: yellow;
+
+            }
+
+            .box4{
+                background: green;
+                position: sticky;
+                top: 0;
+            }
+
+        </style>
+    </head>
+     <body>
+        
+        <!--
+        Static
+        Relative
+        Absolute
+        fixed
+        Sticky
+        -->
+        <div class="parent">
+            <div class="child box1">One</div>
+            <div class="child box2">Two</div>
+            <div class="child box3">Three</div>
+        </div>
+
+        <div class="child box4">Four</div>
+
+        
+     </body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Square Path Animation</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .box {
+      height: 100px;
+      width: 100px;
+      background-color: black;
+      position: absolute;
+      animation-name: squaremove;
+      animation-duration: 8s;
+      animation-iteration-count: infinite;
+      animation-timing-function: linear;
+    }
+
+    @keyframes squaremove {
+      0% {
+        transform: translate(0, 0);
+        background: black;
+      }
+      25% {
+        transform: translate(80vw, 0);
+        background: red;
+      }
+      50% {
+        transform: translate(80vw, 80vh);
+        background: orange;
+      }
+      75% {
+        transform: translate(0, 80vh);
+        background: purple;
+      }
+      100% {
+        transform: translate(0, 0);
+        background: green;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="box"></div>
+</body>
+</html>

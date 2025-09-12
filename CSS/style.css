@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.parent-container{
+    border: 1px solid black;
+    width: 800px;
+    justify-self: center;
+    height: 100vh;
+}

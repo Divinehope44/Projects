@@ -1,0 +1,30 @@
+
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TikTok Login</title>
+</head>
+<body>
+  <h1>Login To TikTok</h1>
+  <button onclick="loginWithTikTok()">Login</button>
+
+  <script>
+    function loginWithTikTok() {
+      const clientKey = 'YOUR_CLIENT_KEY';
+      const redirectUri = 'http://localhost:3000/callback';
+      const scope = 'user.info.basic';
+
+      const authUrl = `https://www.tiktok.com/v2/auth/authorize/` +
+        `?client_key=${clientKey}` +
+        `&response_type=code` +
+        `&scope=${encodeURIComponent(scope)}` +
+        `&redirect_uri=${encodeURIComponent(redirectUri)}` +
+        `&state=random123`;
+
+      window.location.href = authUrl;
+      
+    }
+  </script>
+</body>
+</html>

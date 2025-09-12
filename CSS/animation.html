@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Animation in CSS</title>
+
+        <style>
+            *{
+                margin: 0;
+                padding: o;
+                box-sizing: border-box;
+            }
+
+            .box{
+                height: 200px;
+                width: 200px;
+                background: blue;
+                /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+                animation-name: slide;
+                animation-duration: 6000ms;
+                animation-timing-function: ease;
+                animation-iteration-count: 3;
+    
+            }
+
+            @keyframes slide{
+                from{
+                    transform: translate(0);
+
+                }
+
+                to{
+                    /* transform: translate(100px); */
+                }
+                10%{
+                    transform: scale(2,0);
+                }
+                20%{
+                    background: teal;
+                }
+                30%{
+                    display: none;
+                }
+                50%{
+                    display: block;
+                }
+                
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box"></div>
+    </body>
+</html>
